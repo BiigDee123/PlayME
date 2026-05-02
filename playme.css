@@ -1,0 +1,203 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+.top-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 15px;
+}
+
+#brand-name {
+    color: rgb(214, 36, 66);
+    font-weight: bolder;
+    padding-top: 6px;
+}
+
+.search-nav {
+    display: flex;
+}
+
+.search-nav #search {
+    border: none;
+    border-radius: 6px;
+    padding-left: 10px;
+    background-color: white;
+    color: black;
+    font-weight: 500;
+    width: 170px;
+}
+
+.search-nav #search-btn {
+    background-color: rgb(214, 36, 66);
+    color: white;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    height: 40px;
+}
+
+.search-nav #search-btn:hover {
+    background-color: rgb(214, 36, 66,0.8);
+    transition: all ease-in-out 0.3s;
+}
+
+.hero {
+    text-align: center;
+}
+
+#greeting, #random {
+    margin-top: 4vh;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+#para {
+    color: rgb(214, 36, 66);
+}
+
+#random {
+    padding-left: 15px;
+}
+
+.card {
+    background-color: rgba(46, 46, 46, 0.4);
+    display: flex;
+    height: 200px;
+    margin: 20px 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    gap: 20px;
+}
+
+.card:hover {
+    background-color: rgba(46, 46, 46, 0.5);
+    transition: all ease-in-out 0.3s;
+}
+
+.card img {
+    height: 160px;
+    width: 160px;
+    margin-top: 10px;
+    border: 1px solid white;
+    border-radius: 80px;
+}
+
+.details {
+    color: white;
+    margin-top: 30px;
+    display: block;
+    font-size: 12px;
+}
+
+#artist {
+    color: white;
+    text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.music {
+    display: flex;
+    justify-content: space-between;
+}
+
+#artiste {
+    margin-top: 8px;
+    text-decoration: underline;
+}
+
+.music-display {
+    background-color: rgba(46, 46, 46, 0.4);
+    color: white;
+    height: 300px;
+    border: none;
+    border-radius: 15px;
+    margin: 4px 15px;
+    margin-bottom: 20px;
+    padding: 10px;
+    overflow: auto;
+}
+
+.music-display:hover {
+    background-color: rgba(46, 46, 46, 0.5);
+    transition: all ease-in-out 0.3s;
+}
+
+@media screen and (min-width: 1000px) {
+    #brand-name {
+        font-size: 28px;
+        letter-spacing: 1px;
+        font-weight: bolder;
+    }
+    #greeting {
+        font-size: 28px;
+        letter-spacing: 1px;
+        font-weight: bolder;
+    }
+    #para {
+        font-size: 28px;
+        letter-spacing: 1px;
+        font-weight: bolder;
+    }
+    .top-nav {
+        margin: 15px 10%;
+    }
+
+    .search-nav #search {
+        width: 280px;
+        border-radius: 0;
+    }
+
+    .search-nav #search-btn {
+        border-radius: 0;
+    }
+    #random {
+        text-align: center;
+        letter-spacing: 3px;
+    }
+
+    .card {
+        padding-left: 20%;
+        margin: 15px 10%;
+        height: 250px;
+    }
+    .card img {
+    height: 180px;
+    width: 180px;
+    border: 1px solid white;
+    border-radius: 90px;
+    }
+
+    .details {
+    margin-left: 100px;
+    font-size: 18px;
+    letter-spacing: 1px;
+    }
+
+    #artist {
+        font-size: 25px;
+    }
+
+    #artiste {
+        font-size: 18px;
+    }
+
+    .music-display {
+    margin: 15px 10%;
+    padding-left: 30px;
+    padding-right: 30px;
+    letter-spacing: 1px;
+    }
+    
+}
